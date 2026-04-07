@@ -172,7 +172,7 @@ export default function SignupCard() {
       </div>
 
       <p style={{ color: 'rgba(139,69,19,0.35)', fontSize: '0.7rem', textAlign: 'center' }}>
-        no app download needed · launching soon
+        app launching soon
       </p>
     </div>
   )
