@@ -1,0 +1,134 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* ─── Base ─────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #D6C0B3;
+  color: #AE2D80;
+  /* subtle dot texture — matches main app */
+  background-image: radial-gradient(circle, rgba(139,69,19,0.15) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* ─── Buttons ───────────────────────────────────────────────── */
+.btn-primary {
+  background: linear-gradient(135deg, #FFD700 0%, #FFA500 60%, #FF8C00 100%);
+  color: #3d1a00;
+  font-weight: 700;
+  border-radius: 9999px;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 16px rgba(255, 165, 0, 0.25);
+}
+
+.btn-primary:hover {
+  transform: scale(1.04) translateY(-1px);
+  box-shadow: 0 8px 28px rgba(255, 165, 0, 0.4);
+}
+
+.btn-primary:active {
+  transform: scale(0.98);
+}
+
+.btn-ghost {
+  border: 1.5px solid rgba(174, 45, 128, 0.35);
+  border-radius: 9999px;
+  color: rgba(174, 45, 128, 0.7);
+  transition: all 0.18s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-ghost:hover {
+  border-color: #AE2D80;
+  color: #AE2D80;
+  background: rgba(174, 45, 128, 0.05);
+}
+
+/* ─── Cards ─────────────────────────────────────────────────── */
+.warm-card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(237, 201, 163, 0.6);
+  box-shadow: 0 8px 32px rgba(139, 69, 19, 0.1), inset 0 1px 0 rgba(255,255,255,0.5);
+}
+
+.warm-card-hover {
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.warm-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 40px rgba(139, 69, 19, 0.16), inset 0 1px 0 rgba(255,255,255,0.5);
+}
+
+/* ─── Section divider ───────────────────────────────────────── */
+.section-divider {
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(139,69,19,0.15), transparent);
+}
+
+/* ─── Scrollbar ─────────────────────────────────────────────── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #D6C0B3;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(174, 45, 128, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(174, 45, 128, 0.4);
+}
+
+/* ─── FAQ accordion ─────────────────────────────────────────── */
+.faq-item {
+  border-bottom: 1px solid rgba(139, 69, 19, 0.1);
+  transition: border-color 0.2s;
+}
+
+.faq-item.open {
+  border-color: rgba(174, 45, 128, 0.2);
+}
+
+/* ─── Animations ────────────────────────────────────────────── */
+@keyframes gentle-float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50%       { transform: translateY(-10px) rotate(1deg); }
+}
+
+@keyframes romantic-glow {
+  0%, 100% { box-shadow: 0 0 15px rgba(139,69,19,0.15), 0 8px 32px rgba(139,69,19,0.1); }
+  50%       { box-shadow: 0 0 30px rgba(139,69,19,0.25), 0 12px 40px rgba(139,69,19,0.15); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+
+.gentle-float   { animation: gentle-float 4s ease-in-out infinite; }
+.romantic-glow  { animation: romantic-glow 3s ease-in-out infinite; }
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
