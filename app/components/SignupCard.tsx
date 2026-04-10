@@ -57,7 +57,7 @@ export default function SignupCard() {
           rate my rizz
         </h1>
         <p className="mt-2 text-sm" style={{ color: 'rgba(139,69,19,0.6)' }}>
-          60 seconds. ai score. zero mercy.
+          talk like you’re on a date. get your rizz scored by AI.
         </p>
       </div>
 
@@ -118,7 +118,7 @@ export default function SignupCard() {
           <form onSubmit={handleEmailSubmit} noValidate className="flex flex-col gap-4">
             <div className="flex items-center justify-between">
               <p className="font-serif italic font-bold text-sm" style={{ color: '#AE2D80' }}>
-                early access
+                exclusive early access
               </p>
               <span
                 className="px-3 py-1 rounded-full text-xs font-bold"
